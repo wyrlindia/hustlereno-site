@@ -387,6 +387,7 @@ footer button:hover{color:var(--ink)}
 @keyframes bolden{0%,8%{font-weight:300;letter-spacing:-.04em}28%,78%{font-weight:800;letter-spacing:-.02em}96%,100%{font-weight:300;letter-spacing:-.04em}}
 @keyframes bline{0%,18%{transform:scaleX(0)}34%,76%{transform:scaleX(1);transform-origin:left}77%{transform-origin:right}94%,100%{transform:scaleX(0);transform-origin:right}}
 @media (prefers-reduced-motion:reduce){.hero h1 .bold{font-weight:800}}
+.cs-hd{display:flex;align-items:flex-end;justify-content:space-between;gap:16px 32px;flex-wrap:wrap}.cs-hd h1{flex:1 1 420px}.cs-hd .be-btn{flex:none;margin-bottom:8px;background:#0057FF;color:#fff}.cs-hd .be-btn:hover{background:#0047d1}
 </style></head>
 <body><div class="edge edge-t" aria-hidden="true"></div><div class="edge edge-b" aria-hidden="true"></div>
 <a class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to content</a>
@@ -623,14 +624,17 @@ const PROJECTS=[
   decisions:['Dark grounds, one bright red accent and a single call to action, so every post reads in a second on a phone.'],
   learned:['Design can be simple and straightforward. With the right elements in the right place, a post does its job.'],
   gallery:[['img/netrocon-1.jpg','We are hiring: graphic designer'],['img/netrocon-2.jpg','Hiring: Google Ads'],['img/netrocon-3.jpg','Hiring: SEO'],['img/netrocon-4.jpg','Lead-generation ad']]},
- {id:'icat',be:136272681,org:'ICAT Design & Media College',title:'Giving students a reason to choose animation.',
-  desc:'Admissions creatives for a design and media college.',
-  disc:['Advertising','Social Media','Education'],year:'2020',layout:'half',
+ {id:'icat',be:136272681,org:'ICAT Design & Media College',agency:'Netrocon Digital',title:'Selling the dream of ICAT.',
+  desc:'An admissions campaign for a design, media and animation college in Chennai: posters, banners, pamphlets, brochures, animation videos and motion graphics.',
+  disc:['Campaign','Advertising','Motion'],year:'2020',layout:'half',
   media:{video:'loops/icat.mp4',poster:'loops/icat.jpg'},
-  context:['ICAT is a design and media college. Its admissions posts speak to students choosing a career, and to the parents deciding with them.'],
-  approach:['"Choose Animation, Choose ICAT": a newspaper-style chart on the growth of animation sits beside the call to action, so the reason comes before the ask.','A bold "Apply now" post in red and blue for the design and media programmes.'],
-  decisions:['Lead with the argument, then the college. A parent who sees the industry growing is already halfway to yes.'],
-  gallery:[['img/icat-1.jpg','Choose Animation, Choose ICAT'],['img/icat-2.jpg','Apply now']]},
+  context:['ICAT is a design, media and animation college in Chennai. The college reached out to us at Netrocon Digital for its admissions season, and it was a fun brief to think about.'],
+  challenge:['Help the college curate its admissions content and get the creatives out to students, across every channel the campaign used.'],
+  role:['Graphic Designer at Netrocon Digital. The college\'s marketing team ran the campaign, and we graphic designers and content writers gave them everything they needed to send out.'],
+  approach:['Posters, banners, pamphlets and brochures for the admissions season.','A post for every course and career, from animation and gaming to photography, fashion and interior design.','Animation videos and motion graphics for the campaign.'],
+  decisions:['It all came together well, and the client was very happy with how admissions went.'],
+  learned:['You have to show the work in a way that brings people inside. It was like selling the dream of ICAT to students. It was fun, and I learned a lot, produced a lot and gave a lot.'],
+  gallery:[['img/icat-p5.jpg','Make a fulfilling career'],['img/icat-p6.jpg','No. 1 animation and gaming college'],['img/icat-p2.jpg','Masters in Animation'],['img/icat-p1.jpg','Become a game designer'],['img/icat-p7.jpg','Get placed'],['img/icat-p4.jpg','Apply now'],['img/icat-p9.jpg','Photography studio'],['img/icat-p8.jpg','Fashion'],['img/icat-p3.jpg','Guest lectures'],['img/icat-1.jpg','Choose Animation, Choose ICAT']]},
  {id:'ielts',org:'IDP · IELTS',title:'Explaining a band score in fifteen seconds.',
   desc:'Short motion pieces for IELTS, the English test run by IDP, for students planning to study abroad.',
   disc:['Motion','Information Design','Education'],year:'2023 – now',layout:'half',
@@ -733,9 +737,9 @@ function renderCase(p){const i=PROJECTS.indexOf(p),nx=PROJECTS[(i+1)%PROJECTS.le
  const missing=p.learned?[]:['learned'];
  const body=SEC.filter(([k])=>p[k]).map(([k,h])=>`<h2>${h}</h2><div class="tx">${k==='approach'?`<ul>${p[k].map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:p[k].map(x=>`<p>${esc(x)}</p>`).join('')}</div>`).join('');
  const fl=p.media.video?`<video muted loop playsinline autoplay preload="auto" poster="${p.media.poster}" src="${p.media.video}"></video>`:mediaHTML(p);
- $('#cs').innerHTML=`<div class="cs-top"><a class="back" href="#work">← All work</a><p class="mono" style="margin-top:28px">${esc(p.org)}</p><h1 style="margin-top:12px">${esc(p.title)}</h1><p class="lead">${esc(p.desc)}</p>
+ $('#cs').innerHTML=`<div class="cs-top"><a class="back" href="#work">← All work</a><p class="mono" style="margin-top:28px">${esc(p.org)}</p><div class="cs-hd"><h1 style="margin-top:12px">${esc(p.title)}</h1><a class="btn be-btn" href="${p.be?'https://www.behance.net/gallery/'+p.be+'/'+p.id:'https://www.behance.net/renorj'}" target="_blank" rel="noopener">${p.be?'View on Behance':'More on Behance'} <span class="arw">↗</span></a></div><p class="lead">${esc(p.desc)}</p>
  <div class="meta"><div><b>Organisation</b>${esc(p.org)}</div>${p.agency?`<div><b>Agency</b>${esc(p.agency)}</div>`:''}<div><b>Discipline</b>${p.disc.map(esc).join(', ')}</div>${p.year?`<div><b>Year</b>${esc(p.year)}</div>`:''}${(XP.find(x=>x[0].startsWith(p.org.split(' ')[0]))||['',''])[1]?`<div><b>My role</b>${esc((XP.find(x=>x[0].startsWith(p.org.split(' ')[0]))||['',''])[1])}</div>`:''}</div></div>
- <p style="margin-top:18px"><a class="tl" href="${p.be?'https://www.behance.net/gallery/'+p.be+'/'+p.id:'https://www.behance.net/renorj'}" target="_blank" rel="noopener">${p.be?'See the full project on Behance':'See more on Behance'} <span class="arw">↗</span></a></p></div>
+ </div>
  <div class="flag" style="view-transition-name:hero">${fl}</div>
  <div class="cs-b">${body}
  ${p.gallery?'':`<h2>Final applications</h2><div class="tx"><p class="todo">The artwork for this project is on its way. Until then, the preview above is placeholder material.</p></div>`}
