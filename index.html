@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reno K — Multidisciplinary Designer &amp; Visual Storyteller</title>
-<meta name="description" content="Reno K is a multidisciplinary designer based in Chennai, India, working across brand communication, marketing design, visual storytelling, AI and design education.">
+<meta name="description" content="Reno K is a designer in India, working across brand communication, marketing design, visual storytelling, AI and design education.">
 <meta property="og:title" content="Reno K — Multidisciplinary Designer & Visual Storyteller">
-<meta property="og:description" content="Reno K is a multidisciplinary designer based in Chennai, India, working across brand communication, marketing design, visual storytelling, AI and design education.">
+<meta property="og:description" content="Reno K is a designer in India, working across brand communication, marketing design, visual storytelling, AI and design education.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="img/me-about.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="claude:search" content="Reno K's editorial personal portfolio: selected work with case studies (PMI San Francisco Bay Area, Sun News, Film Companion, Netrocon Digital, Notion Press, ICAT, IELTS, IDP, Shrus Eternity, Grundfos, Thin Black Brush), about, experience, fun photos and a Let's talk page.">>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Caveat:wght@500;600&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&family=Caveat:wght@500;600&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2211.5%22 fill=%22none%22 stroke=%22%2320201E%22 stroke-width=%227%22/%3E%3C/svg%3E">
 <style>
 /* ===== Tokens: edit colours and type here ===== */
@@ -381,6 +381,12 @@ footer button:hover{color:var(--ink)}
 .docbox button{position:absolute;top:18px;right:22px;background:#fff;border:0;border-radius:99px;width:40px;height:40px;font-size:20px;cursor:pointer}
 .ct .it,.tk-h .it{font-family:inherit;font-weight:inherit;font-size:1em;line-height:inherit;letter-spacing:inherit;color:var(--accent)}
 .close{font-family:inherit!important;font-weight:500!important;font-size:22px!important;letter-spacing:-.01em;color:var(--ink)!important}
+
+.hero h1 .bold{font-weight:300;color:var(--accent);position:relative;display:inline-block;animation:bolden 4.2s var(--ease) 1.4s infinite}
+.hero h1 .bold:after{content:"";position:absolute;left:0;right:0;bottom:.02em;height:.09em;border-radius:9px;background:var(--accent);transform:scaleX(0);transform-origin:left;animation:bline 4.2s var(--ease) 1.4s infinite}
+@keyframes bolden{0%,8%{font-weight:300;letter-spacing:-.04em}28%,78%{font-weight:800;letter-spacing:-.02em}96%,100%{font-weight:300;letter-spacing:-.04em}}
+@keyframes bline{0%,18%{transform:scaleX(0)}34%,76%{transform:scaleX(1);transform-origin:left}77%{transform-origin:right}94%,100%{transform:scaleX(0);transform-origin:right}}
+@media (prefers-reduced-motion:reduce){.hero h1 .bold{font-weight:800}}
 </style></head>
 <body><div class="edge edge-t" aria-hidden="true"></div><div class="edge edge-b" aria-hidden="true"></div>
 <a class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to content</a>
@@ -400,9 +406,9 @@ footer button:hover{color:var(--ink)}
   <div class="wrap">
     <div class="hero" id="hero">
       <p class="hi">Hey, I'm Reno 👋</p>
-      <h1><span class="ln"><span>I make complicated things</span></span><span class="ln"><span>easier to understand</span></span><span class="ln"><span>and <span class="it">a little more interesting</span></span></span><span class="ln"><span>to look at.</span></span></h1>
+      <h1><span class="ln"><span>Content is all around the world.</span></span><span class="ln"><span>I make it <b class="bold" aria-label="bold">bold</b>,</span></span><span class="ln"><span>so more things get sold.</span></span></h1>
       <div class="row">
-        <p>I'm a multidisciplinary designer based in Chennai, India. I work at the intersection of brand, communication and technology, turning ideas into visual stories across <span class="hw" tabindex="0">screens<img src="img/fc-scam1992.jpg" alt=""></span>, <span class="hw" tabindex="0">paper<img src="img/wusca-2025.jpg" alt=""></span> and everything in between.</p>
+        <p>A designer in India, trying to blend communication and technology and turn ideas into visual stories across <span class="hw" tabindex="0">screens<img src="img/fc-scam1992.jpg" alt=""></span>, <span class="hw" tabindex="0">paper<img src="img/wusca-2025.jpg" alt=""></span> and everything in between.</p>
         <div><p>Occasionally <span class="hw" tabindex="0">teaching<img src="img/teach-1.jpg" alt=""></span>. Constantly learning. Currently curious about what AI can do for creativity.</p>
         <div class="links"><a class="tl" href="#work" data-scroll="work">Explore my work <span class="arw dn">↓</span></a><a class="tl" href="#about">A little about me <span class="arw">↗</span></a></div></div>
       </div>
@@ -497,7 +503,7 @@ footer button:hover{color:var(--ink)}
    <p class="lead">A project, a collaboration, a design question or just a good conversation. I'd love to hear from you.</p>
   </div>
   <aside class="tk-card" aria-label="Contact details">
-   <div class="tk-clock"><span class="dot" id="tkdot"></span><span id="tktime">Chennai, India</span></div>
+   <div class="tk-clock"><span class="dot" id="tkdot"></span><span id="tktime">India</span></div>
    <p class="dim" id="tkmood" style="font-size:15px;margin-top:2px"></p>
    <div class="tk-mail"><a href="mailto:knowingreno@gmail.com">knowingreno@gmail.com</a><button class="tb" id="cpmail">Copy</button></div>
    <div class="tk-links"><a class="tl" href="https://www.linkedin.com/in/knowingreno/" target="_blank" rel="noopener">LinkedIn <span class="arw">↗</span></a><a class="tl" href="https://www.behance.net/renorj" target="_blank" rel="noopener">Behance <span class="arw">↗</span></a><a class="tl" href="#resume">Résumé <span class="arw">↗</span></a></div>
@@ -578,36 +584,37 @@ footer button:hover{color:var(--ink)}
    file in img/ or loops/ and change its path below. Nothing else to touch.
    ===================================================================== */
 const PROJECTS=[
- {id:'pmi',org:'PMI San Francisco Bay Area',title:'Making every event easy to say yes to.',
-  desc:'Event, mentorship and community posts for the Project Management Institute\'s San Francisco Bay Area chapter.',
-  disc:['Social Media','Event Design','Templates'],year:'2020 – 21',layout:'full',
+ {id:'pmi',org:'PMI San Francisco Bay Area',agency:'Netrocon Digital',be:259648501,title:'One brand standard, in every size.',
+  desc:'Keeping the Project Management Institute\'s brand standards consistent across every post, size and format for its San Francisco Bay Area chapter.',
+  disc:['Brand Standards','Social Media','Templates'],year:'2020 – 21',layout:'full',
   media:{video:'loops/pmi-bay-area.mp4',poster:'loops/pmi-bay-area.jpg'},
-  context:['PMI San Francisco Bay Area is a chapter of the Project Management Institute: a volunteer-run community of project managers with talks, workshops and a mentorship programme through the year.'],
-  challenge:['A busy chapter has a lot of events to talk about. Each post has to say what the event is, who is speaking and how to sign up, without the feed turning into a wall of flyers.'],
-  role:['Designed through Solvable Creations, as Graphic Designer and then Senior Graphic Designer.'],
-  approach:['An announce, explain, remind rhythm for every event, so each one gets a proper lead-up instead of a single post.','Speaker cards and registration guides that walk members through signing up.','A mentorship series and seasonal posts that keep the community side of the chapter visible between events.'],
-  decisions:['One set of templates for everything, so every event drops into the same frame and the chapter always looks like itself.'],
-  gallery:[['img/pmi.jpg','Event announcement'],['img/pmi-mentorship.jpg','Mentorship series'],['img/pmi-fathers.jpg','Seasonal community post']]},
- {id:'sun-news',org:'Sun News',title:'The news doesn\'t wait.',
-  desc:'Designing timely visual stories for a 24-hour Tamil news channel: explainers, live-result templates, sports and cinema cards, thumbnails and motion.',
+  context:['The Project Management Institute is a global organisation with chapters around the world. Its brand has looked the same for years and thousands of people work with it every day. For the San Francisco Bay Area chapter, only the imagery changes.'],
+  challenge:['Every piece had to follow PMI\'s brand guidelines to the letter, at US market standards, in every ratio and at every scale of production.'],
+  role:['Graphic Designer, through Netrocon Digital.'],
+  approach:['Learned the brand guidelines inside out, then applied them to every format, from feed posts to banners and stories.','Built templates so the standards held in every size, whoever used them.','Covered events, mentorship and community moments, all inside the same system.'],
+  learned:['This was early in my design career, and my first time designing to US market standards. I had no idea how particular, how clean and how consistent a big organisation like PMI would be.','Getting into it was a huge opportunity. I learned everything from brand guidelines to the standards that have to be followed at that level. It felt new, very different from the Indian market, and it was engaging, challenging and one of my best experiences.'],
+  gallery:[]},
+ {id:'sun-news',org:'Sun News',agency:'TING (ting.in)',be:136645463,title:'Where spontaneity met creativity.',
+  desc:'Social, YouTube and on-air visuals for one of the biggest Tamil news channels: live templates, data cards, sports and cinema cards, thumbnails and motion.',
   disc:['Information Design','Social Media','Motion'],year:'2021 – 22',layout:'half',
   media:{video:'loops/sun-news.mp4',poster:'loops/sun-news.jpg'},
-  context:['Sun News is a 24-hour Tamil news channel. Its social and YouTube feeds post through the day, every day, so the design desk works at the speed of the newsroom.'],
-  challenge:['A story breaks, and the card has to be out while it still matters. Every post has to be readable in Tamil at a glance, true to the facts and still look like Sun News, whether the topic is a war, a budget or a cricket record.'],
-  role:['Lead Graphic Designer through TING, September 2021 to May 2022, on-site in the Sun News newsroom in Chennai.'],
-  approach:['Explainer series that break a big story into a run of posts, like the War Timeline on Russia and Ukraine, year by year.','Ready-to-fill templates for live moments: state election tallies on results day and Budget 2022–23 reaction, highlight and update cards.','Data cards that turn numbers into one clear picture: party finances, district maps, price changes and record stats.','Sports and cinema feature cards for the fans, from 17 Years of Dhonism and IPL auction updates to release calendars and anniversaries.','YouTube thumbnails, channel milestones such as 5 million subscribers, and short animated pieces.'],
-  decisions:['Templates did the heavy lifting. With the layout, type sizes and Sun News frame locked, a breaking update only needed new words and a photo, so speed never cost clarity.','Each series got its own look inside the brand, a newspaper texture for timelines, deep red and gold for budget day, so regular followers could spot the series instantly.'],
-  gallery:[['img/sn-war-timeline.jpg','War Timeline: Russia and Ukraine explainer series'],['img/sn-budget-live.jpg','Budget 2022–23 live coverage'],['img/sn-election-tally.jpg','Results-day tally template, 2022 state elections'],['img/sn-gdp-chart.jpg','Data card: what regional parties declared in assets, 2019–20'],['img/sn-tn-map.jpg','District map explainer'],['img/sn-dhonism.jpg','17 Years of Dhonism'],['img/sn-king-kohli.jpg','King Kohli: 100 Tests'],['img/sn-ashes-story.jpg','Kutty Story: how the Ashes got its name'],['img/sn-abd-360.jpg','AB de Villiers tribute'],['img/sn-ratan-tata.jpg','Ratan Tata birthday tribute'],['img/sn-master.jpg','Cinema calendar'],['img/sn-kgf-beast.jpg','KGF and Beast release clash'],['img/sn-internet-minute.jpg','What happens in one internet minute, 2021'],['img/sn-elephants.jpg','Save Elephants data story'],['img/sn-zelenskyy.jpg','Profile: Volodymyr Zelenskyy'],['img/sn-5m.jpg','5 million YouTube subscribers']]},
- {id:'film-companion',org:'Film Companion',title:'A little more cinema in your feed.',
-  desc:'Translating film reviews, articles and cultural conversations into visual stories for social media.',
+  context:['Sun News is a massive Tamil news channel. I was assigned to its digital team, designing for Facebook, Instagram and YouTube, and at times for the channel itself.'],
+  challenge:['When a story breaks, the post has to go out while it still matters: readable at a glance and true to the facts. And it has to look like Sun News. A brand that big has its own standards, from the boldness to the colours and the tone, and everything that goes out has to stand on them.'],
+  role:['Lead Graphic Designer through TING, September 2021 to May 2022, on-site in the Sun News newsroom.'],
+  approach:['Ready-to-fill templates for big moments, so the minute the government announced the budget or results came in, the posts were ready to go.','Data cards that carry a lot of information in one frame: big numbers, bold key lines and the right picture.','Sports and cinema cards for the fans.','YouTube thumbnails and channel milestones.'],
+  decisions:['The posts reached millions of viewers. I still remember people in the comments praising the admin for the designs, and those posters bringing people together are some of my fondest memories.'],
+  learned:['Designers often want everything minimal and global. But a channel stands on its own. Sun News stands for Tamil culture: its colours, its legacy and its way of putting huge ideas together in one format.','In news, one picture often has to carry a lot of data. At first, so much content on one page felt wrong to me. I thought it would not work. It worked. I learned how big the numbers should be, which lines to make bold and why, which images to use and which to leave out, and how careful you have to be with anything that goes out to the public.'],
+  gallery:[['img/sn-budget-live.jpg','Budget 2022–23 live coverage'],['img/sn-tn-map.jpg','District map explainer'],['img/sn-dhonism.jpg','17 Years of Dhonism'],['img/sn-king-kohli.jpg','King Kohli: 100 Tests'],['img/sn-ashes-story.jpg','Kutty Story: how the Ashes got its name'],['img/sn-abd-360.jpg','AB de Villiers tribute'],['img/sn-ratan-tata.jpg','Ratan Tata birthday tribute'],['img/sn-master.jpg','Cinema calendar'],['img/sn-kgf-beast.jpg','KGF and Beast release clash'],['img/sn-internet-minute.jpg','What happens in one internet minute, 2021'],['img/sn-elephants.jpg','Save Elephants data story'],['img/sn-5m.jpg','5 million YouTube subscribers']]},
+ {id:'film-companion',org:'Film Companion',be:259648371,title:'A little more cinema in your feed.',
+  desc:'FC Gold and Hotlist creatives for Film Companion, made at the speed of the reviews.',
   disc:['Editorial Design','Social Media','Entertainment'],year:'2020 – 21',layout:'half',
   media:{video:'loops/film-companion.mp4',poster:'loops/film-companion.jpg'},
-  context:['Film Companion reviews the best of Indian film and streaming. Its FC Gold picks and Hotlist needed to feel as premium as the shows they celebrate, and still go out fast, week after week.'],
-  role:['Graphic Design Intern, December 2020 to February 2021. Key art and social templates.'],
-  approach:['A cinematic key-art style for FC Gold: dark grounds, gold type, the show\'s own mood up front.','Hotlist and talent-pick templates that take any name or face and still look designed.','Rules for type, crops and badges so every new title drops straight into the system.'],
-  decisions:['One look, many titles. Scam 1992, Paatal Lok, Panchayat and more share the same frame, so the feed reads as a collection rather than a stream of one-offs.'],
-  gallery:[['img/fc-scam1992.jpg','FC Gold: Scam 1992'],['img/fc-hotlist.jpg','Hotlist template'],['img/fc-paatallok.jpg','FC Gold: Paatal Lok'],['img/fc-panchayat.jpg','FC Gold: Panchayat']]},
- {id:'netrocon',org:'Netrocon Digital',title:'Hiring posts that make people want to apply.',
+  context:['Film Companion is a Mumbai film brand started by Anupama Chopra. It has a big, diverse team across India, with a representative in each state, all coming together as one Film Companion.'],
+  role:['Graphic Design Intern, December 2020 to February 2021, working with lead graphic designer Kimberly, who set the templates.'],
+  approach:['The moment a review or story went up, we found the pictures, put them together nicely and sent them out, mail after mail.'],
+  learned:['I am happy to have designed FC Gold creatives, to have been part of the Hotlist 2021, and to have worked with such a large crew. Timing mattered most, so I learned to get things done, quickly and well.'],
+  gallery:[]},
+ {id:'netrocon',be:136272783,org:'Netrocon Digital',title:'Hiring posts that make people want to apply.',
   desc:'Recruitment and lead-generation creatives for a digital marketing agency.',
   disc:['Social Media','Recruitment','Performance Ads'],year:'',layout:'half',
   media:{video:'loops/netrocon.mp4',poster:'loops/netrocon.jpg'},
@@ -615,7 +622,7 @@ const PROJECTS=[
   approach:['A hiring series with one post per open role, from graphic designer to Google Ads and SEO, in one dark look with the role as the headline.','Lead-generation ads that sum up a service in one line, like a "digital prescription" for customer acquisition.'],
   decisions:['Dark grounds, one bright red accent and a single call to action, so every post reads in a second on a phone.'],
   gallery:[['img/netrocon-1.jpg','We are hiring: graphic designer'],['img/netrocon-2.jpg','Hiring: Google Ads'],['img/netrocon-3.jpg','Hiring: SEO'],['img/netrocon-4.jpg','Lead-generation ad']]},
- {id:'book-covers',org:'Notion Press',title:'Judging a book by its cover, on purpose.',
+ {id:'book-covers',be:136273453,org:'Notion Press',title:'Judging a book by its cover, on purpose.',
   desc:'Cover design directions for self-published titles at Notion Press.',
   disc:['Book Covers','Editorial','Typography'],year:'2021',layout:'half',
   media:{video:'loops/book-covers.mp4',poster:'loops/book-covers.jpg'},
@@ -624,7 +631,7 @@ const PROJECTS=[
   approach:['Several directions for each title, so the author picks a mood instead of approving a single guess.','Blockchain Consortiums: a copper coin as the hero, from a clean white cover to bold green colour fields.','Secrets of the Lost Queen: an ornate frame, a moonlit night and a crown in a beam of light, all with the same title lock-up.'],
   decisions:['The title lock-up stays fixed across directions, so the only thing the author is comparing is the idea.'],
   gallery:[['img/book-5.jpg','Secrets of the Lost Queen: the crown'],['img/book-4.jpg','Secrets of the Lost Queen: moonlight'],['img/book-6.jpg','Secrets of the Lost Queen: gold frame'],['img/book-3.jpg','Secrets of the Lost Queen: red frame'],['img/book-1.jpg','Blockchain Consortiums: green field'],['img/book-2.jpg','Blockchain Consortiums: arch']]},
- {id:'icat',org:'ICAT Design & Media College',title:'Giving students a reason to choose animation.',
+ {id:'icat',be:136272681,org:'ICAT Design & Media College',title:'Giving students a reason to choose animation.',
   desc:'Admissions creatives for a design and media college.',
   disc:['Advertising','Social Media','Education'],year:'2020',layout:'half',
   media:{video:'loops/icat.mp4',poster:'loops/icat.jpg'},
@@ -640,7 +647,7 @@ const PROJECTS=[
   challenge:['An overall band is built from four skills. It is simple once you see it, and confusing in a paragraph.'],
   approach:['Reading, Listening, Writing and Speaking sit around a ring, the four scores fill in, and the overall band appears in the middle.','Vertical 9:16 with sound, made for Reels and Stories.'],
   gallery:[['loops/ielts-full.mp4','Your Canadian study journey starts with IELTS','v','loops/ielts-full.jpg']]},
- {id:'idp-welcome',org:'IDP Education',title:'Getting 250+ people to say hello.',
+ {id:'idp-welcome',be:170951535,org:'IDP Education',title:'Getting 250+ people to say hello.',
   desc:'A welcome film for the IDP Digital Campus in Chennai, made for a visit by IDP\'s Board and leadership. Made by one person.',
   disc:['Film','Photography','Art Direction'],year:'2023',layout:'full',
   media:{video:'loops/idp-welcome.mp4',poster:'loops/idp-welcome.jpg'},
@@ -649,7 +656,7 @@ const PROJECTS=[
   approach:['I photographed more than 250 people on the team, one by one, each holding a "Welcome to DC" card.','The portraits were cut into one rapid-fire hello, followed by IDP\'s values told by the people who live them.','Mockups of the entrance came first, then the film played on the day.'],
   decisions:['Faces over logos. A welcome lands harder when it comes from the whole campus. In the words of the Director, IDP Digital Campus: "They could just not believe that it was done by one person."'],
   gallery:[['img/idp-welcome.jpg','Mockup of the three entrance screens','w'],['img/idpw-3.jpg','The portrait wall'],['img/idpw-4.jpg','The values sequence'],['img/idpw-5.jpg','From mockup to the real entrance'],['loops/idp-welcome-reel.mp4','The film, cut for Instagram','v','loops/idp-welcome-reel.jpg']]},
- {id:'idp',org:'IDP Connect UK & Ireland',title:'Making international education easier to navigate.',
+ {id:'idp',be:220508747,org:'IDP Connect UK & Ireland',title:'Making international education easier to navigate.',
   desc:'Turning complex information into clear, accessible communication for students, universities and international education teams.',
   disc:['Visual Communication','Marketing Design','Editorial'],year:'2023 – now',layout:'half',
   media:{video:'loops/wuscas.mp4',poster:'loops/wuscas.jpg'},
@@ -659,14 +666,14 @@ const PROJECTS=[
   approach:['A new cover and look each year: a gold-on-black weave in 2023, light rays and a gold hex pattern in 2024, gold rays on navy with event photography in 2025.','Category spreads for all twelve awards: title, explainer, a real student review with stars, the shortlist and the sponsor lock-up.','Welcome letter, running order, menu and sponsor pages, delivered as print-ready files with bleed and crop marks.','For 2026, a long-scroll digital edition for phones, with a contents list that jumps straight to each category.'],
   decisions:['Every category gets the same beat, so guests find their award quickly. The grid stays put while the cover and colour change each year, which kept new awards, like the 2025 Mental Health and Wellbeing Support category, easy to slot in.'],
   gallery:[['img/wusca-2025.jpg','WUSCAs 2025 brochure cover'],['img/wusca-2023-spread.jpg','Category spread, 2023','w'],['img/wusca-2024.jpg','WUSCAs 2024 cover'],['img/wusca-2023.jpg','WUSCAs 2023 cover'],['img/wusca-night.jpg','Awards night'],['img/wusca-cat.jpg','Category page'],['img/wusca-2026.jpg','2026 digital edition','w']]},
- {id:'shrus',org:'Shrus Eternity',title:'Letting the jewellery do the talking.',
+ {id:'shrus',be:259648611,org:'Shrus Eternity',title:'Letting the jewellery do the talking.',
   desc:'Brand look and social posts for a jewellery label.',
   disc:['Brand Identity','Social Media','Jewellery'],year:'',layout:'half',
   media:{video:'loops/shrus-eternity.mp4',poster:'loops/shrus-eternity.jpg'},
   context:['Shrus Eternity is a jewellery brand. Its posts needed to feel premium without shouting, so the pieces stay the hero.'],
   approach:['A warm cream and bronze palette with plenty of space around every piece.','Brand cards and post templates that share one frame and one type style.'],
   gallery:[['img/shrus.jpg','Brand post'],['img/shrus-open.jpg','Brand post'],['img/shrus-card.jpg','Brand card']]},
- {id:'grundfos',org:'Grundfos',title:'Making pump technology easy to read.',
+ {id:'grundfos',be:259648981,agency:'Solvable Creations',org:'Grundfos',title:'Making pump technology easy to read.',
   desc:'Product and solution posts for engineers, built inside a strict global brand system.',
   disc:['B2B','Social Media','Product Communication'],year:'2019 – 21',layout:'half',
   media:{video:'loops/grundfos.mp4',poster:'loops/grundfos.jpg'},
@@ -695,7 +702,7 @@ const XP=[
 ];
 const EDU=[['Education',[['MA, Social Entrepreneurship','Madras School of Social Work'],['B.Com, Business and Corporate Communications','Mar Gregorios College, 2016 – 19']]],
  ['Volunteering',[['Student Mentor','Foundation for Excellence, 2023 – now'],['Volunteer','Teach For India, 2023 – 24']]]];
-const NOW=[['Exploring','AI as a creative collaborator.'],['Thinking about','How to make information feel less overwhelming.'],['Learning','How to ask better questions.'],['Enjoying','The space between design and storytelling.'],['Based in','Chennai, India.']];
+const NOW=[['Exploring','AI as a creative collaborator.'],['Thinking about','How to make information feel less overwhelming.'],['Learning','How to ask better questions.'],['Enjoying','The space between design and storytelling.'],['Based in','India.']];
 const FUN=[
  {t:'Travel',p:['img/fun/travel-01.jpg','img/fun/travel-02.jpg','img/fun/travel-03.jpg','img/fun/travel-04.jpg','img/fun/travel-05.jpg','img/fun/travel-06.jpg','img/fun/travel-07.jpg','img/fun/travel-08.jpg','img/fun/travel-09.jpg']},
  {t:'Stages',p:['img/fun/stage-01.jpg','img/fun/stage-02.jpg','img/fun/stage-03.jpg','img/fun/stage-04.jpg','img/fun/stage-05.jpg','img/fun/stage-06.jpg','img/fun/stage-07.jpg','img/fun/stage-08.jpg','img/fun/stage-09.jpg','img/fun/stage-10.jpg','img/fun/stage-11.jpg','img/fun/stage-12.jpg','img/fun/stage-13.jpg','img/fun/stage-14.jpg','img/fun/stage-15.jpg','img/fun/stage-16.jpg','img/fun/stage-17.jpg','img/fun/stage-18.jpg','img/fun/stage-19.jpg','img/fun/stage-20.jpg','img/fun/stage-21.jpg','img/fun/stage-22.jpg','img/fun/stage-23.jpg','img/fun/stage-24.jpg','img/fun/stage-25.jpg','img/fun/stage-26.jpg','img/fun/stage-27.jpg','img/fun/stage-28.jpg']},
@@ -729,13 +736,14 @@ function renderFun(){const tabs=$('#tabs'),ph=$('#ph'),tt=$('#tabtxt');if(tt)tt.
   ph.innerHTML=(f.doc?`<button class="sq doc big" data-doc="${f.doc}" aria-label="Play the documentary"><i>▶</i><span class="mono" style="position:absolute;left:14px;bottom:12px;color:#fff;opacity:.8">Documentary</span></button>`:'')+f.p.map((s,k)=>`<figure class="sq${(k%9==(f.doc?5:0)&&f.p.length-k>=5)?' big':''}" style="--d:${Math.min(k,14)*45}ms"><img src="${s}" alt="${f.t} photo ${k+1}" loading="${k<8?'eager':'lazy'}" data-cap=""></figure>`).join('')+(f.soon?`<div class="soon sq">${esc(f.soon)}</div>`:'');
   ph.classList.remove('anim');void ph.offsetWidth;ph.classList.add('anim');};
  tabs.innerHTML=FUN.map(f=>`<button role="tab">${f.t}${f.p.length?` <sup>${f.p.length+(f.doc?1:0)}</sup>`:''}</button>`).join('');$$('button',tabs).forEach((b,i)=>b.onclick=()=>show(i));show(0);}
-const SEC=[['context','Context'],['challenge','Challenge'],['role','Role and collaborators'],['approach','Approach'],['decisions','Design decisions'],['exploration','Exploration']];
+const SEC=[['context','Context'],['challenge','Challenge'],['role','Role and collaborators'],['approach','Approach'],['decisions','Design decisions'],['learned','What I learned'],['exploration','Exploration']];
 function renderCase(p){const i=PROJECTS.indexOf(p),nx=PROJECTS[(i+1)%PROJECTS.length];
- const missing=['challenge','approach','decisions','exploration','learned'].filter(k=>!p[k]);
+ const missing=p.learned?[]:['learned'];
  const body=SEC.filter(([k])=>p[k]).map(([k,h])=>`<h2>${h}</h2><div class="tx">${k==='approach'?`<ul>${p[k].map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:p[k].map(x=>`<p>${esc(x)}</p>`).join('')}</div>`).join('');
  const fl=p.media.video?`<video muted loop playsinline autoplay preload="auto" poster="${p.media.poster}" src="${p.media.video}"></video>`:mediaHTML(p);
  $('#cs').innerHTML=`<div class="cs-top"><a class="back" href="#work">← All work</a><p class="mono" style="margin-top:28px">${esc(p.org)}</p><h1 style="margin-top:12px">${esc(p.title)}</h1><p class="lead">${esc(p.desc)}</p>
- <div class="meta"><div><b>Organisation</b>${esc(p.org)}</div><div><b>Discipline</b>${p.disc.map(esc).join(', ')}</div>${p.year?`<div><b>Year</b>${esc(p.year)}</div>`:''}${(XP.find(x=>x[0].startsWith(p.org.split(' ')[0]))||['',''])[1]?`<div><b>My role</b>${esc((XP.find(x=>x[0].startsWith(p.org.split(' ')[0]))||['',''])[1])}</div>`:''}</div></div>
+ <div class="meta"><div><b>Organisation</b>${esc(p.org)}</div>${p.agency?`<div><b>Agency</b>${esc(p.agency)}</div>`:''}<div><b>Discipline</b>${p.disc.map(esc).join(', ')}</div>${p.year?`<div><b>Year</b>${esc(p.year)}</div>`:''}${(XP.find(x=>x[0].startsWith(p.org.split(' ')[0]))||['',''])[1]?`<div><b>My role</b>${esc((XP.find(x=>x[0].startsWith(p.org.split(' ')[0]))||['',''])[1])}</div>`:''}</div></div>
+ <p style="margin-top:18px"><a class="tl" href="${p.be?'https://www.behance.net/gallery/'+p.be+'/'+p.id:'https://www.behance.net/renorj'}" target="_blank" rel="noopener">${p.be?'See the full project on Behance':'See more on Behance'} <span class="arw">↗</span></a></p></div>
  <div class="flag" style="view-transition-name:hero">${fl}</div>
  <div class="cs-b">${body}
  ${p.gallery?'':`<h2>Final applications</h2><div class="tx"><p class="todo">The artwork for this project is on its way. Until then, the preview above is placeholder material.</p></div>`}
@@ -778,7 +786,7 @@ function renderTalk(){const tp=$('#topics'),ex=$('#tkextra'),nm=$('#tkname'),em=
  $('#tkcopy').onclick=async()=>{if(!check())return;const c=compose();try{await navigator.clipboard.writeText('To: '+CONTACT.email+'\nSubject: '+c.subj+'\n\n'+c.body);out.textContent='Copied. Paste it into an email to '+CONTACT.email+'.';}catch(e){out.textContent='Your browser would not copy. Email '+CONTACT.email+' directly.';}};
  $('#cpmail').onclick=async e=>{try{await navigator.clipboard.writeText(CONTACT.email);e.target.textContent='Copied';setTimeout(()=>e.target.textContent='Copy',1600);}catch(x){e.target.textContent='Select it above';}};
  const tick=()=>{const now=new Date(),t=now.toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit',hour12:true}),hr=+now.toLocaleString('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',hour12:false});
-  $('#tktime').textContent=`It's ${t} in Chennai`;const late=hr>=23||hr<7;$('#tkdot').classList.toggle('off',late);
+  $('#tktime').textContent=`It's ${t} in India`;const late=hr>=23||hr<7;$('#tkdot').classList.toggle('off',late);
   $('#tkmood').textContent=late?'Probably asleep. Your note will be waiting for me.':hr<12?'Morning here.':hr<18?'Afternoon here.':'Evening here.';};
  tick();setInterval(tick,30000);}
 
