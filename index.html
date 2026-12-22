@@ -327,6 +327,17 @@ footer button:hover{color:var(--ink)}
 @media (min-width:641px) and (max-width:1024px){.ph-grid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:640px){.edge-t{height:128px}.edge-t::before{background:linear-gradient(var(--bg) 62%,rgba(250,249,246,.7) 80%,rgba(250,249,246,0))}}
 
+/* other side */
+.os-ph{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 28px}
+.os-ph figure{margin:0;aspect-ratio:4/5;overflow:hidden;border-radius:14px;background:var(--tint)}
+.os-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.os{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;list-style:none;padding:0;margin:0}
+.os li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.os b{display:block;font-weight:600;font-size:17px;margin-bottom:4px}
+.os span{display:block;color:var(--mute);font-size:15px;line-height:1.5}
+.os small{display:block;font-family:var(--mono,monospace);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-bottom:8px}
+@media (max-width:900px){.os{grid-template-columns:1fr 1fr}.os-ph{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.os{grid-template-columns:1fr}}
 /* about photo marquee */
 .amq{width:100vw;margin:48px 0 0 calc(50% - 50vw);overflow:hidden;padding:18px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .amq-t{display:flex;gap:18px;width:max-content;animation:amq 70s linear infinite}
@@ -471,6 +482,11 @@ footer button:hover{color:var(--ink)}
     <div class="sh rv"><h2>Places I've learned a thing or two.</h2><p></p></div>
     <ul class="xp rv" data-xp></ul>
     <div class="edu rv" data-edu></div>
+  </div>
+  <div class="sec" style="margin-top:72px;padding-bottom:0">
+    <div class="sh rv"><h2>The other side of my work.</h2><p>It took my family almost a hundred years to go from farming to higher education. No family should need a century to move one step forward, so this is what I do with the rest of my time: teaching, mentoring and learning from communities.</p></div>
+    <div class="os-ph rv"><figure><img src="img/teach-1.jpg" alt="Reno teaching a design session" loading="lazy"></figure><figure><img src="img/fun-kl-forum.jpg" alt="Reno speaking at the Global Future Forum in Malaysia" loading="lazy"></figure><figure><img src="img/tedx-crew.jpg" alt="Reno with the TEDxNapier Bridge crew" loading="lazy"></figure><figure><img src="img/teach-4.jpg" alt="Reno teaching in a lecture hall" loading="lazy"></figure></div>
+    <ul class="os rv"><li><small>In the classroom</small><b>Teach For India</b><span>Taught primary school students in North Chennai, with lessons rooted in their own culture.</span></li><li><small>In the classroom</small><b>Chennai Photo Biennale</b><span>Ran photography workshops so government school children could tell their own stories.</span></li><li><small>In the classroom</small><b>IIT Madras</b><span>Tutored students in design and design tools through hands-on projects.</span></li><li><small>In the classroom</small><b>Foundation For Excellence</b><span>Mentor engineering students from low-income families. Outstanding Mentor, 2024-25.</span></li><li><small>With design</small><b>NalandaWay Foundation</b><span>Posters and social media for the foundation's scholars in Bengaluru, Chennai and Delhi.</span></li><li><small>With design</small><b>PMI Pune Deccan and Chennai</b><span>Volunteer designer for both chapters, including Kovai Sangamam 2026.</span></li><li><small>In the community</small><b>TEDxNapier Bridge</b><span>Crew for Countdown 2025: operations, logistics, stage and marketing.</span></li><li><small>In the community</small><b>Global Future Forum, Malaysia</b><span>Shared why education and awareness come first.</span></li><li><small>In the community</small><b>Unpacking Sustainability</b><span>Student Coordinator for the MSSW x Fairtrade NAPP national conference, 2025.</span></li><li><small>In the field</small><b>Sirumalai rural immersion</b><span>Mapped two villages with families and co-wrote a proposal for a Community Resource Centre.</span></li><li><small>In the field</small><b>Seven social enterprises</b><span>Learned from Tula, Aravind Eye Care, Vaahaa, Museum of Possibilities and more.</span></li><li><small>In the field</small><b>Field research</b><span>A Master's study on how gig workers in India live and lead their days.</span></li></ul>
   </div>
   <div class="sec" style="margin-top:72px;padding-bottom:0">
     <div class="sh rv"><h2>Currently.</h2><p></p></div>
