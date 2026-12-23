@@ -543,6 +543,7 @@ footer button:hover{color:var(--ink)}
    <div class="tk-clock"><span class="dot" id="tkdot"></span><span id="tktime">India</span></div>
    <p class="dim" id="tkmood" style="font-size:15px;margin-top:2px"></p>
    <div class="tk-mail"><a href="mailto:knowingreno@gmail.com">knowingreno@gmail.com</a><button class="tb" id="cpmail">Copy</button></div>
+   <div class="tk-mail" style="margin-top:0;border-top:0"><a href="mailto:dm@hustlereno.com">dm@hustlereno.com</a><button class="tb" id="cpmail2">Copy</button></div>
    <div class="tk-links"><a class="tl" href="https://www.linkedin.com/in/knowingreno/" target="_blank" rel="noopener">LinkedIn <span class="arw">↗</span></a><a class="tl" href="https://www.behance.net/renorj" target="_blank" rel="noopener">Behance <span class="arw">↗</span></a><a class="tl" href="#resume">Résumé <span class="arw">↗</span></a></div>
    <p class="mono" style="margin-top:16px">Open to senior roles in the UK, Malaysia, Singapore or remote.</p>
   </aside>
@@ -762,7 +763,7 @@ const FUN=[
  {t:'Food',p:['img/fun/food-101.jpg','img/fun/food-102.jpg','img/fun/food-103.jpg','img/fun/food-104.jpg','img/fun/food-105.jpg','img/fun/food-106.jpg','img/fun/food-107.jpg','img/fun/food-108.jpg','img/fun/food-109.jpg','img/fun/food-110.jpg','img/fun/food-111.jpg','img/fun/food-112.jpg','img/fun/food-113.jpg','img/fun/food-114.jpg','img/fun/food-115.jpg','img/fun/food-116.jpg']}
 ].filter(f=>f.p.length);
 
-const CONTACT={email:'knowingreno@gmail.com',links:[['LinkedIn','https://www.linkedin.com/in/knowingreno/'],['Behance','https://www.behance.net/renorj']]};
+const CONTACT={email:'knowingreno@gmail.com',email2:'dm@hustlereno.com',links:[['LinkedIn','https://www.linkedin.com/in/knowingreno/'],['Behance','https://www.behance.net/renorj']]};
 
 /* ===================== rendering ===================== */
 const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)];
@@ -781,7 +782,7 @@ function renderXP(){$$('[data-xp]').forEach(ul=>{ul.innerHTML=XP.map(([o,r,y,d],
  $$('button',ul).forEach(b=>b.onclick=()=>{const li=b.parentNode,o=li.classList.toggle('op');b.setAttribute('aria-expanded',o);});});
  $$('[data-edu]').forEach(d=>d.innerHTML=EDU.map(([h,rows])=>`<div><h3>${h}</h3>${rows.map(([a,b])=>`<p>${esc(a)}<br><span>${esc(b)}</span></p>`).join('')}</div>`).join(''));
  $$('[data-now]').forEach(d=>d.innerHTML=NOW.map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join(''));
- $$('[data-contact]').forEach(d=>d.innerHTML=`<div class="wrap ct rv"><h2>Have something <span class="it">interesting</span> in mind?</h2><p>A project, a collaboration, a design question or just a good conversation. I'd love to hear from you.</p><a class="btn" href="#wall">Say hello <span class="arw">↗</span></a><div class="cl"><span class="tl" style="border:0">${CONTACT.email}</span>${CONTACT.links.map(([n,u])=>`<a class="tl" href="${u}" target="_blank" rel="noopener">${n} <span class="arw">↗</span></a>`).join('')}</div></div>`);}
+ $$('[data-contact]').forEach(d=>d.innerHTML=`<div class="wrap ct rv"><h2>Have something <span class="it">interesting</span> in mind?</h2><p>A project, a collaboration, a design question or just a good conversation. I'd love to hear from you.</p><a class="btn" href="#wall">Say hello <span class="arw">↗</span></a><div class="cl"><span class="tl" style="border:0">${CONTACT.email}</span><span class="tl" style="border:0">${CONTACT.email2}</span>${CONTACT.links.map(([n,u])=>`<a class="tl" href="${u}" target="_blank" rel="noopener">${n} <span class="arw">↗</span></a>`).join('')}</div></div>`);}
 function renderFun(){const tabs=$('#tabs'),ph=$('#ph'),tt=$('#tabtxt');if(tt)tt.remove();
  const show=i=>{$$('button',tabs).forEach((b,j)=>{b.classList.toggle('on',i==j);b.setAttribute('aria-selected',i==j);});const f=FUN[i];
   ph.innerHTML=(f.doc?`<button class="sq doc big" data-doc="${f.doc}" aria-label="Play the documentary"><i>▶</i><span class="mono" style="position:absolute;left:14px;bottom:12px;color:#fff;opacity:.8">Documentary</span></button>`:'')+f.p.map((s,k)=>`<figure class="sq${(k%9==(f.doc?5:0)&&f.p.length-k>=5)?' big':''}" style="--d:${Math.min(k,14)*45}ms"><img src="${s}" alt="${f.t} photo ${k+1}" loading="${k<8?'eager':'lazy'}" data-cap=""></figure>`).join('')+(f.soon?`<div class="soon sq">${esc(f.soon)}</div>`:'');
@@ -835,6 +836,7 @@ function renderTalk(){const tp=$('#topics'),ex=$('#tkextra'),nm=$('#tkname'),em=
  $('#tksend').onclick=()=>{if(!check())return;const c=compose();const a=document.createElement('a');a.href='mailto:'+CONTACT.email+'?subject='+encodeURIComponent(c.subj)+'&body='+encodeURIComponent(c.body);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
   out.textContent='Your email app should open now. If it didn\'t, tap "Copy my message" and paste it into an email to '+CONTACT.email+'.';};
  $('#tkcopy').onclick=async()=>{if(!check())return;const c=compose();try{await navigator.clipboard.writeText('To: '+CONTACT.email+'\nSubject: '+c.subj+'\n\n'+c.body);out.textContent='Copied. Paste it into an email to '+CONTACT.email+'.';}catch(e){out.textContent='Your browser would not copy. Email '+CONTACT.email+' directly.';}};
+ $('#cpmail2').onclick=async e=>{try{await navigator.clipboard.writeText(CONTACT.email2);e.target.textContent='Copied';setTimeout(()=>e.target.textContent='Copy',1600);}catch(x){e.target.textContent='Select it above';}};
  $('#cpmail').onclick=async e=>{try{await navigator.clipboard.writeText(CONTACT.email);e.target.textContent='Copied';setTimeout(()=>e.target.textContent='Copy',1600);}catch(x){e.target.textContent='Select it above';}};
  const tick=()=>{const now=new Date(),t=now.toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit',hour12:true}),hr=+now.toLocaleString('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',hour12:false});
   $('#tktime').textContent=`It's ${t} in India`;const late=hr>=23||hr<7;$('#tkdot').classList.toggle('off',late);
