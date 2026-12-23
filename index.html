@@ -143,7 +143,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 footer button{background:none;border:0;cursor:pointer;color:var(--mute);font-size:14px;padding:0}
 footer button:hover{color:var(--ink)}
 /* generic page */
-.pg{padding:clamp(40px,6vw,80px) 0 clamp(56px,8vw,96px)}
+.pg{padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(56px,8vw,96px)}
 .pg .lead{font-size:19px;color:var(--mute);max-width:56ch;margin-top:16px}
 /* case study */
 .cs-top{padding:clamp(32px,5vw,64px) 0 32px}
@@ -341,6 +341,7 @@ footer button:hover{color:var(--ink)}
 .ss-dots button{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.5);cursor:pointer}
 .ss-dots button.on{background:#fff;width:22px;border-radius:8px}
 .reel{position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:var(--tint);border:1px solid var(--line)}.reel video{width:100%;height:100%;object-fit:contain;display:block;background:#000}@media (max-width:640px){.reel{aspect-ratio:9/16;max-width:420px;margin:0 auto}}.reel-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:var(--dim);font-size:17px}.reel-play{width:64px;height:64px;border-radius:50%;background:var(--ink);position:relative}.reel-play:after{content:"";position:absolute;left:26px;top:20px;border-left:18px solid var(--bg);border-top:12px solid transparent;border-bottom:12px solid transparent}.rs-pdfs{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}.wy-fig{margin:0;border-radius:22px;overflow:hidden}.wy-fig img{width:100%;display:block}
+@media (max-width:640px){.tl{padding-top:6px;padding-bottom:6px}}
 .msn{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .msn>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
 .msn h3{font-size:19px;margin:0 0 4px;font-weight:600}
@@ -793,7 +794,7 @@ function renderXP(){$$('[data-xp]').forEach(ul=>{ul.innerHTML=XP.map(([o,r,y,d],
  $$('[data-contact]').forEach(d=>d.innerHTML=`<div class="wrap ct rv"><h2>Have something <span class="it">interesting</span> in mind?</h2><p>A project, a collaboration, a design question or just a good conversation. I'd love to hear from you.</p><a class="btn" href="#wall">Say hello <span class="arw">↗</span></a><div class="cl"><span class="tl" style="border:0">${CONTACT.email}</span><span class="tl" style="border:0">${CONTACT.email2}</span>${CONTACT.links.map(([n,u])=>`<a class="tl" href="${u}" target="_blank" rel="noopener">${n} <span class="arw">↗</span></a>`).join('')}</div></div>`);}
 function renderFun(){const tabs=$('#tabs'),ph=$('#ph'),tt=$('#tabtxt');if(tt)tt.remove();
  const show=i=>{$$('button',tabs).forEach((b,j)=>{b.classList.toggle('on',i==j);b.setAttribute('aria-selected',i==j);});const f=FUN[i];
-  ph.innerHTML=(f.doc?`<button class="sq doc big" data-doc="${f.doc}" aria-label="Play the documentary"><i>▶</i><span class="mono" style="position:absolute;left:14px;bottom:12px;color:#fff;opacity:.8">Documentary</span></button>`:'')+f.p.map((s,k)=>`<figure class="sq${(k%9==(f.doc?5:0)&&f.p.length-k>=5)?' big':''}" style="--d:${Math.min(k,14)*45}ms"><img src="${s}" alt="${f.t} photo ${k+1}" loading="${k<8?'eager':'lazy'}" data-cap=""></figure>`).join('')+(f.soon?`<div class="soon sq">${esc(f.soon)}</div>`:'');
+  ph.innerHTML=(f.doc?`<button class="sq doc big" data-doc="${f.doc}" aria-label="Play the documentary"><i>▶</i><span class="mono" style="position:absolute;left:14px;bottom:12px;color:#fff;opacity:.8">Documentary</span></button>`:'')+f.p.map((s,k)=>`<figure class="sq${(k%9==(f.doc?5:0)&&f.p.length-k>=5)?' big':''}" style="--d:${Math.min(k,14)*45}ms"><img src="${s}" alt="${f.t} photo ${k+1}" loading="lazy" data-cap=""></figure>`).join('')+(f.soon?`<div class="soon sq">${esc(f.soon)}</div>`:'');
   ph.classList.remove('anim');void ph.offsetWidth;ph.classList.add('anim');};
  tabs.innerHTML=FUN.map(f=>`<button role="tab">${f.t}${f.p.length?` <sup>${f.p.length+(f.doc?1:0)}</sup>`:''}</button>`).join('');$$('button',tabs).forEach((b,i)=>b.onclick=()=>show(i));show(0);}
 const SEC=[['context','Context'],['challenge','Challenge'],['role','Role and collaborators'],['approach','Approach'],['decisions','Design decisions'],['learned','What I learned'],['exploration','Exploration']];
@@ -1199,7 +1200,7 @@ window.RENO={sticker,S,C,draw,drawShape,T,M,eio,SEQ,mountO,opener,setFont:f=>{FA
 </script>
 <script>
 (()=>{const f=document.querySelector('[data-ss]');if(!f)return;const im=[...f.querySelectorAll('img')],cap=f.querySelector('figcaption'),dots=f.querySelector('.ss-dots');let i=0,t;
-im.forEach((x,k)=>{x.loading='eager';const b=document.createElement('button');b.setAttribute('aria-label','Photo '+(k+1));b.onclick=()=>{go(k);run()};dots.appendChild(b)});
+im.forEach((x,k)=>{const b=document.createElement('button');b.setAttribute('aria-label','Photo '+(k+1));b.onclick=()=>{go(k);run()};dots.appendChild(b)});
 function go(k){im[i].classList.remove('on');dots.children[i].classList.remove('on');i=(k+im.length)%im.length;im[i].classList.add('on');dots.children[i].classList.add('on');cap.textContent=im[i].dataset.c}
 function run(){clearInterval(t);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)t=setInterval(()=>go(i+1),3800)}
 f.onmouseenter=()=>clearInterval(t);f.onmouseleave=run;go(0);run()})();
