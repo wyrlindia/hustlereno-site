@@ -340,7 +340,7 @@ footer button:hover{color:var(--ink)}
 .ss-dots{position:absolute;right:16px;bottom:18px;z-index:2;display:flex;gap:6px}
 .ss-dots button{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.5);cursor:pointer}
 .ss-dots button.on{background:#fff;width:22px;border-radius:8px}
-.reel{position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:var(--tint);border:1px solid var(--line)}.reel video{width:100%;height:100%;object-fit:cover;display:block}.reel-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:var(--dim);font-size:17px}.reel-play{width:64px;height:64px;border-radius:50%;background:var(--ink);position:relative}.reel-play:after{content:"";position:absolute;left:26px;top:20px;border-left:18px solid var(--bg);border-top:12px solid transparent;border-bottom:12px solid transparent}.rs-pdfs{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}.wy-fig{margin:0;border-radius:22px;overflow:hidden}.wy-fig img{width:100%;display:block}
+.reel{position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:var(--tint);border:1px solid var(--line)}.reel video{width:100%;height:100%;object-fit:contain;display:block;background:#000}@media (max-width:640px){.reel{aspect-ratio:9/16;max-width:420px;margin:0 auto}}.reel-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:var(--dim);font-size:17px}.reel-play{width:64px;height:64px;border-radius:50%;background:var(--ink);position:relative}.reel-play:after{content:"";position:absolute;left:26px;top:20px;border-left:18px solid var(--bg);border-top:12px solid transparent;border-bottom:12px solid transparent}.rs-pdfs{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}.wy-fig{margin:0;border-radius:22px;overflow:hidden}.wy-fig img{width:100%;display:block}
 .msn{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .msn>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
 .msn h3{font-size:19px;margin:0 0 4px;font-weight:600}
@@ -447,7 +447,7 @@ footer button:hover{color:var(--ink)}
 
   <div class="sec" id="reel"><div class="wrap">
     <div class="sh rv"><h2>Showreel.</h2><p>A quick look at the work in motion.</p></div>
-    <div class="reel rv" data-reel><div class="reel-ph"><span class="reel-play" aria-hidden="true"></span><p>The new showreel is on its way.</p></div></div>
+    <div class="reel rv" data-reel><video controls playsinline preload="none" poster="loops/reel-16x9.jpg" src="loops/reel-16x9.mp4" aria-label="Reno K showreel"></video></div>
   </div></div>
 
   <div class="sec"><div class="wrap ab">
@@ -1204,5 +1204,6 @@ function go(k){im[i].classList.remove('on');dots.children[i].classList.remove('o
 function run(){clearInterval(t);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)t=setInterval(()=>go(i+1),3800)}
 f.onmouseenter=()=>clearInterval(t);f.onmouseleave=run;go(0);run()})();
 </script>
+<script>(function(){var v=document.querySelector('[data-reel] video');if(v&&matchMedia('(max-width:640px)').matches){v.poster='loops/reel-9x16.jpg';v.src='loops/reel-9x16.mp4';}})();</script>
 </body>
 </html>
