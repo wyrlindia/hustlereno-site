@@ -9,3 +9,11 @@ Reno K's personal portfolio. A static site: plain HTML, CSS and JavaScript, no b
 
 ## Edit content
 All projects, experience and Fun photos live in one data block near the top of the script in `index.html` (search for `SITE DATA`). Images are in `img/`, card loops in `loops/`.
+
+## Update, 29 Dec 2026 (branch `update-29-dec-2026`)
+- Contact email is now `dm@hustlereno.com` everywhere on the page. The résumé PDF still has the old address.
+- Experience list: grey logos in equal boxes (`img/logos/g/`).
+- Sabr Space case study: new text, client quote, new thumbnail, reels, website film and screenshots.
+- Fun page: new album lines, new photos, tight square grid.
+
+To run it locally: `python3 -m http.server` in this folder, then open http://localhost:8000.
